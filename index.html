@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>senileca.uno — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Particle canvas for background animation -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">senileca<span>.uno</span></a>
+    <div class="nav-links">
+      <a href="#about" class="nav-link" data-reveal>About</a>
+      <a href="#work" class="nav-link" data-reveal>Work</a>
+      <a href="#contact" class="nav-link" data-reveal>Contact</a>
+      <button class="nav-link customize-toggle" id="customize-toggle" data-reveal>Customize</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow" data-reveal data-parallax="0.03">Creative Portfolio</div>
+      <h1 class="hero-title" data-parallax="0.05">
+        <span class="hero-line" data-reveal>Design.</span>
+        <span class="hero-line" data-reveal>Create.</span>
+        <span class="hero-line" data-reveal>Inspire.</span>
+      </h1>
+      <p class="hero-subtitle" data-reveal data-parallax="0.02">
+        A curated collection of artistic and professional work — exploring the intersection of creativity and craft.
+      </p>
+      <a href="#work" class="hero-cta" data-reveal>
+        <span>View Work</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M7 17L17 7M17 7H7M17 7V17"/>
+        </svg>
+      </a>
+    </div>
+    <div class="scroll-indicator" data-reveal>
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="section-grid">
+      <div class="section-label" data-reveal data-parallax="0.02">
+        <span class="label-number">01</span>
+        <span class="label-text">About</span>
+      </div>
+      <div class="section-content">
+        <h2 class="section-heading" data-reveal>
+          Bringing ideas to life through thoughtful design and creative execution.
+        </h2>
+        <div class="about-columns">
+          <div class="about-col" data-reveal>
+            <p>
+              I'm a multidisciplinary creative focused on building memorable digital experiences.
+              My work spans visual design, interactive development, and brand identity — always
+              with an emphasis on craft and intentionality.
+            </p>
+          </div>
+          <div class="about-col" data-reveal>
+            <p>
+              Every project is an opportunity to push boundaries and discover new forms of
+              expression. I believe the best work comes from the tension between structure
+              and spontaneity.
+            </p>
+          </div>
+        </div>
+        <div class="about-stats" data-reveal>
+          <div class="stat">
+            <span class="stat-number" data-count="8">0</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section class="section work" id="work">
+    <div class="section-grid">
+      <div class="section-label" data-reveal data-parallax="0.02">
+        <span class="label-number">02</span>
+        <span class="label-text">Selected Work</span>
+      </div>
+      <div class="section-content">
+        <h2 class="section-heading" data-reveal>
+          A selection of recent projects and creative explorations.
+        </h2>
+      </div>
+    </div>
+
+    <div class="work-grid">
+      <article class="work-card" data-reveal data-tilt>
+        <div class="work-card-image" style="--accent: #e63946;">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-pattern" data-pattern="circles"></div>
+        </div>
+        <div class="work-card-info">
+          <span class="work-card-category">Brand Identity</span>
+          <h3 class="work-card-title">Luminous Studio</h3>
+          <p class="work-card-desc">Complete brand identity system for a contemporary art gallery, including visual language, typography, and digital presence.</p>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal data-tilt>
+        <div class="work-card-image" style="--accent: #457b9d;">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-pattern" data-pattern="waves"></div>
+        </div>
+        <div class="work-card-info">
+          <span class="work-card-category">Web Design</span>
+          <h3 class="work-card-title">Tidal Platform</h3>
+          <p class="work-card-desc">Interactive web experience for an oceanographic research initiative, featuring data visualization and immersive storytelling.</p>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal data-tilt>
+        <div class="work-card-image" style="--accent: #2a9d8f;">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-pattern" data-pattern="grid"></div>
+        </div>
+        <div class="work-card-info">
+          <span class="work-card-category">Creative Direction</span>
+          <h3 class="work-card-title">Echo Festival</h3>
+          <p class="work-card-desc">Art direction and visual campaign for an annual music and arts festival, spanning digital and physical touchpoints.</p>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal data-tilt>
+        <div class="work-card-image" style="--accent: #e9c46a;">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-pattern" data-pattern="dots"></div>
+        </div>
+        <div class="work-card-info">
+          <span class="work-card-category">Interactive</span>
+          <h3 class="work-card-title">Kinetic Type Lab</h3>
+          <p class="work-card-desc">Experimental typography playground exploring motion, generative systems, and the expressive potential of letterforms.</p>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal data-tilt>
+        <div class="work-card-image" style="--accent: #f4a261;">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-pattern" data-pattern="lines"></div>
+        </div>
+        <div class="work-card-info">
+          <span class="work-card-category">Editorial</span>
+          <h3 class="work-card-title">Archive Magazine</h3>
+          <p class="work-card-desc">Layout design and art direction for a quarterly publication exploring architecture, design, and cultural commentary.</p>
+        </div>
+      </article>
+
+      <article class="work-card" data-reveal data-tilt>
+        <div class="work-card-image" style="--accent: #264653;">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-pattern" data-pattern="cross"></div>
+        </div>
+        <div class="work-card-info">
+          <span class="work-card-category">Product Design</span>
+          <h3 class="work-card-title">Forma App</h3>
+          <p class="work-card-desc">UI/UX design for a creative collaboration tool, focused on intuitive workflows and expressive interface design.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="section-grid">
+      <div class="section-label" data-reveal data-parallax="0.02">
+        <span class="label-number">03</span>
+        <span class="label-text">Contact</span>
+      </div>
+      <div class="section-content">
+        <h2 class="contact-heading" data-reveal>
+          Let's work<br><em>together.</em>
+        </h2>
+        <p class="contact-text" data-reveal>
+          Have a project in mind or want to collaborate? I'd love to hear from you.
+        </p>
+        <div class="contact-links" data-reveal>
+          <a href="mailto:hello@senileca.uno" class="contact-link magnetic" data-magnetic>
+            <span>hello@senileca.uno</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </a>
+        </div>
+        <div class="contact-socials" data-reveal>
+          <a href="#" class="social-link magnetic" data-magnetic>Twitter</a>
+          <a href="#" class="social-link magnetic" data-magnetic>Instagram</a>
+          <a href="#" class="social-link magnetic" data-magnetic>Dribbble</a>
+          <a href="#" class="social-link magnetic" data-magnetic>LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" data-reveal>
+    <span>&copy; 2026 senileca.uno</span>
+    <span>All rights reserved</span>
+  </footer>
+
+  <!-- Customization Panel -->
+  <aside class="customize-panel" id="customize-panel">
+    <div class="customize-header">
+      <h3>Customize</h3>
+      <button class="customize-close" id="customize-close">&times;</button>
+    </div>
+    <div class="customize-body">
+      <div class="customize-group">
+        <label class="customize-label">Heading Font</label>
+        <select class="customize-select" id="ctrl-heading-font">
+          <option value="'Playfair Display', serif">Playfair Display</option>
+          <option value="'Inter', sans-serif">Inter</option>
+          <option value="'Space Mono', monospace">Space Mono</option>
+          <option value="'DM Sans', sans-serif">DM Sans</option>
+          <option value="Georgia, serif">Georgia</option>
+        </select>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Body Font</label>
+        <select class="customize-select" id="ctrl-body-font">
+          <option value="'Inter', sans-serif">Inter</option>
+          <option value="'DM Sans', sans-serif">DM Sans</option>
+          <option value="'Space Mono', monospace">Space Mono</option>
+          <option value="'Playfair Display', serif">Playfair Display</option>
+          <option value="Georgia, serif">Georgia</option>
+        </select>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Font Size Scale</label>
+        <input type="range" class="customize-range" id="ctrl-font-scale" min="0.75" max="1.5" step="0.05" value="1">
+        <span class="customize-value" id="val-font-scale">1.00</span>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Heading Weight</label>
+        <input type="range" class="customize-range" id="ctrl-heading-weight" min="300" max="900" step="100" value="700">
+        <span class="customize-value" id="val-heading-weight">700</span>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Letter Spacing</label>
+        <input type="range" class="customize-range" id="ctrl-letter-spacing" min="-0.05" max="0.15" step="0.005" value="0">
+        <span class="customize-value" id="val-letter-spacing">0.000em</span>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Line Height</label>
+        <input type="range" class="customize-range" id="ctrl-line-height" min="1.1" max="2.0" step="0.05" value="1.6">
+        <span class="customize-value" id="val-line-height">1.60</span>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Layout Density</label>
+        <input type="range" class="customize-range" id="ctrl-density" min="0.6" max="1.4" step="0.05" value="1">
+        <span class="customize-value" id="val-density">1.00</span>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Accent Color</label>
+        <div class="color-swatches">
+          <button class="color-swatch active" data-color="#e63946" style="--swatch: #e63946;"></button>
+          <button class="color-swatch" data-color="#457b9d" style="--swatch: #457b9d;"></button>
+          <button class="color-swatch" data-color="#2a9d8f" style="--swatch: #2a9d8f;"></button>
+          <button class="color-swatch" data-color="#e9c46a" style="--swatch: #e9c46a;"></button>
+          <button class="color-swatch" data-color="#f4a261" style="--swatch: #f4a261;"></button>
+          <button class="color-swatch" data-color="#8338ec" style="--swatch: #8338ec;"></button>
+        </div>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Theme</label>
+        <div class="theme-toggle">
+          <button class="theme-btn active" data-theme="dark">Dark</button>
+          <button class="theme-btn" data-theme="light">Light</button>
+        </div>
+      </div>
+      <div class="customize-group">
+        <label class="customize-label">Motion</label>
+        <div class="theme-toggle">
+          <button class="motion-btn active" data-motion="on">On</button>
+          <button class="motion-btn" data-motion="off">Off</button>
+        </div>
+      </div>
+      <button class="customize-reset" id="customize-reset">Reset to Defaults</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
